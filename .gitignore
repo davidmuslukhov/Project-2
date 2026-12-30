@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+drink_roulette_save.json
+drink_roulette_run.json
